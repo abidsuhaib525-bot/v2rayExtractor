@@ -1,1 +1,0 @@
-vless://03fcc618-b93d-6796-6aed-8a38c975d581@66.163.113.9:443?encryption=none&fp=chrome&security=tls&sni=kuruish.org&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3ACA
