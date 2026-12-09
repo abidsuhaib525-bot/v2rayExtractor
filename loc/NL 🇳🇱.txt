@@ -1,12 +1,10 @@
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppam9Vd2Zkbmt6N21YNHBXZGtTcG1FaXhUWkN0MlRSbTFKRHI0QlNhQkFXa0x4WUdvWEJIWGFkRktZNUQ1WmZvVlR3cXN4NDZqQ21FVURuUVVpekpEWXJNN0I1YW5obnU@23.230.52.119:42878#%3E%3E%40FreakConfig%3A%3ANL
 ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTppam9Vd2Zkbmt6N21YNHBXZGtTcG1FaXhUWkN0MlRSbTFKRHI0QlNhQkFXa0x4WUdvWEJIWGFkRktZNUQ1WmZvVlR3cXN4NDZqQ21FVURuUVVpekpEWXJNN0I1YW5obnU@news.bushyjenz.cyou:42878#%3E%3E%40v2ray1_ng%3A%3ANL
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.187:8080#%3E%3E%40v2ray1_ng%3A%3ANL
-ss://Y2hhY2hhMjAtaWV0Zi1wb2x5MTMwNTprMWRCT21PQjRvcWk3VW1wMzdhMWJR@82.38.31.186:8080#%3E%3E%40v2ray1_ng%3A%3ANL
 ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0@151.241.19.29:19999#%3E%3E%40outline_vpn%3A%3ANL
-vless://23330bd9-62f9-0001-b0a2-41c7951bb51b@178.254.168.56:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY&security=reality&sid=1c3e8241a8743df9&sni=brointelengence.com&type=tcp#%3E%3E%40oneclickvpnkeys%3A%3ANL
-vless://4c922a45-0f84-449e-8bc9-99d9e2b7cf06@196.240.4.22:443?alpn=h2&encryption=none&fp=firefox&mode=auto&path=%2F&security=tls&sni=4c922a45.ferrin.uk&type=xhttp#%3E%3E%40oneclickvpnkeys%3A%3ANL
+vless://8b068a65-22c3-47bc-9adf-177cb7b96b8d@ru-nltw1.wemakecode.ru:443?encryption=none&mode=auto&path=%2Fapi%2Fv2%2Fnl-xhttp%2F&security=tls&sni=ru-nltw1.wemakecode.ru&type=xhttp#%3E%3E%40oneclickvpnkeys%3A%3ANL
+vless://a297506d-7144-40dd-95a8-8f36294ca7ba@48.102.32.57:8443?encryption=none&fp=&pbk=XYm7R6nPl8SAPNVm2caC7OhYhff_Yzas7eyG51Q99AQ&security=reality&serviceName=api&sni=chatgpt.com&type=grpc#%3E%3E%40oneclickvpnkeys%3A%3ANL
 vless://e73df646-1f62-41bf-8c50-653497d603d0@163.172.213.174:80?encryption=none&host=SC-TheNetherlands2.09vpn.com&path=%2Fvless%2F&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3ANL
 vless://e73df646-1f62-41bf-8c50-653497d603d0@sc-thenetherlands2.09vpn.com:80?encryption=none&path=%2Fvless%2F&security=none&type=ws#%3E%3E%40oneclickvpnkeys%3A%3ANL
 hysteria2://9acefc01-f649-42f8-a09e-9d62414f140b@146.103.102.187:443/?sni=docs.blog-forme.ru#%3E%3E%40oneclickvpnkeys%3A%3ANL
-hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@big2.cf-data-sync.ru:443/?sni=big2.cf-data-sync.ru#%3E%3E%40oneclickvpnkeys%3A%3ANL
-hysteria2://a4b069f8-c87a-424a-a196-46743963f06c@89.40.70.197:443/?sni=big2.cf-data-sync.ru#%3E%3E%40oneclickvpnkeys%3A%3ANL
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@50.7.38.243:443/?sni=promo.betust.net#%3E%3E%40oneclickvpnkeys%3A%3ANL
+hysteria2://d4ca9415f0eac7897472e1e5b86d2e96@promo.betust.net:443/#%3E%3E%40oneclickvpnkeys%3A%3ANL

@@ -1,4 +1,6 @@
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443/?sni=us.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443/?sni=proxy.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
+vless://afaa13a7-f578-4d29-9396-caf1cc7fe49b@lond-1.turbo-tunnel.com:443?alpn=h2&encryption=none&fp=chrome&security=tls&serviceName=assets0949de8b9829&sni=lond-1.turbo-tunnel.com&type=grpc#%3E%3E%40oneclickvpnkeys%3A%3AGB
 hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443/?sni=edge1.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.53:443/?sni=us.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
 hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.60:443/?sni=cache.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
+hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.59:443/?sni=proxy.oneokser.com#%3E%3E%40oneclickvpnkeys%3A%3AGB
+hysteria2://BAB6yev8LDJAh6sRhyjSsAT5eXMt_bfsZ6CAM_bHTxPhLXnZRIYIGaq3RLHA9yOceCA@hy2.u-xo.ru:25443/?sni=hy2.u-xo.ru#%3E%3E%40oneclickvpnkeys%3A%3AGB
