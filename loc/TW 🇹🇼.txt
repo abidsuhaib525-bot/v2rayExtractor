@@ -1,0 +1,2 @@
+vless://54a84681-99f5-4cff-b42a-832746b0877d@188.164.248.143:443?encryption=none&fp=chrome&host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%3E%3E%40oneclickvpnkeys%3A%3ATW
+vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.0.172:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&insecure=0&host=xx.jimobenpao.com&fp=chrome&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#%3E%3E%40configV2rayNG%3A%3ATW
